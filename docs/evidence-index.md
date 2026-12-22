@@ -12,3 +12,10 @@ Every claim on the front page, with the file that proves it.
 | Receiving port 9997 is enabled for forwarders | [B0-06](../00-splunk-server/screenshots/B0-06-receiving-9997.png) | 0 |
 | The HEC token is enabled and writes to lab_app | [B0-07](../00-splunk-server/screenshots/B0-07-hec-token-list.png) | 0 |
 | The security group allows SSH from my own IP only, with no rule for port 8000 | [B0-08](../00-splunk-server/screenshots/B0-08-security-group.png) | 0 |
+| Two VPCs are joined by a peering connection that is Active | [B1-02](../01-aws-networking/screenshots/B1-02-peering-active.png) | 1 |
+| The private subnet's route table sends traffic for the other VPC to the peering connection | [B1-03](../01-aws-networking/screenshots/B1-03-route-table-lab-b.png) | 1 |
+| The first instance reaches the second one's private address through the peering | [B1-04](../01-aws-networking/screenshots/B1-04-curl-success.png) | 1 |
+| The second instance allows SSH, ping and port 8080 from the first VPC's range only | [B1-07](../01-aws-networking/screenshots/B1-07-security-group-lab-b.png) | 1 |
+| With the port 8080 rule removed, Reachability Analyzer reports Not reachable | [B1-05](../01-aws-networking/screenshots/B1-05-drill-c-analyzer.png) | 1 |
+| With the service stopped, the connection is refused | [B1-05](../01-aws-networking/screenshots/B1-05-drill-d-curl-refused.png) | 1 |
+| Flow Logs recorded an ACCEPT on port 8080 and a REJECT on port 9999 | [B1-06](../01-aws-networking/screenshots/B1-06-flowlogs-reject.png) | 1 |
