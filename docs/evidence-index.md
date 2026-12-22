@@ -19,3 +19,11 @@ Every claim on the front page, with the file that proves it.
 | With the port 8080 rule removed, Reachability Analyzer reports Not reachable | [B1-05](../01-aws-networking/screenshots/B1-05-drill-c-analyzer.png) | 1 |
 | With the service stopped, the connection is refused | [B1-05](../01-aws-networking/screenshots/B1-05-drill-d-curl-refused.png) | 1 |
 | Flow Logs recorded an ACCEPT on port 8080 and a REJECT on port 9999 | [B1-06](../01-aws-networking/screenshots/B1-06-flowlogs-reject.png) | 1 |
+| The CloudWatch agent sends memory metrics from the instance | [B2-01](../02-cloudwatch-eventbridge/screenshots/B2-01-cwagent-memory-metric.png) | 2 |
+| A memory alarm went to In alarm and back to OK | [B2-02](../02-cloudwatch-eventbridge/screenshots/B2-02-alarm-history.png) | 2 |
+| The ALARM state emailed me through SNS | [B2-03](../02-cloudwatch-eventbridge/screenshots/B2-03-alarm-email.png) | 2 |
+| An EventBridge rule watches for stopped and terminated instances | [B2-04](../02-cloudwatch-eventbridge/screenshots/B2-04-eventbridge-rule.png) | 2 |
+| With the instance role removed, the agent logged a credentials error | [B2-05](../02-cloudwatch-eventbridge/screenshots/B2-05-agent-log-error.png) | 2 |
+| An alarm with the wrong dimensions stays INSUFFICIENT_DATA | [B2-06](../02-cloudwatch-eventbridge/screenshots/B2-06-wrong-dimensions.png) | 2 |
+| Stopping the instance emailed me the event | [B2-07](../02-cloudwatch-eventbridge/screenshots/B2-07-event-email.png) | 2 |
+| The lab's alarms, rule, topic and instance were deleted afterwards | [B2-08](../02-cloudwatch-eventbridge/screenshots/B2-08-cleanup-check.png) | 2 |
