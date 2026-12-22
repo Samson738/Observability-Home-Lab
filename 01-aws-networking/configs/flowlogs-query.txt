@@ -1,0 +1,3 @@
+fields @timestamp, srcAddr, dstPort, action
+| filter dstPort = 8080 or dstPort = 9999
+| sort @timestamp desc

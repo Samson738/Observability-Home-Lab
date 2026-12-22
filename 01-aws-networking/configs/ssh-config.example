@@ -1,0 +1,11 @@
+# ~/.ssh/config on my laptop. lab-b has no route to the internet, so SSH jumps through lab-a.
+Host lab-a
+  HostName <lab-a-public-ip>
+  User ec2-user
+  IdentityFile ~/.ssh/<your-key>.pem
+
+Host lab-b
+  HostName <lab-b-private-ip>
+  User ec2-user
+  IdentityFile ~/.ssh/<your-key>.pem
+  ProxyJump lab-a
