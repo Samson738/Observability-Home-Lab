@@ -1,1 +1,14 @@
-# observability-home-lab
+# Observability home lab
+
+My personal home lab for practising Splunk, AWS monitoring and incident workflows. This is practice work in my own accounts, not production work.
+
+| Block | Topic | Status |
+| --- | --- | --- |
+| 0 | [One Splunk Enterprise server](00-splunk-server/README.md) | In progress: server works, two evidence files to add |
+| 1 | AWS networking and Flow Logs | Not added yet |
+| 2 | CloudWatch and EventBridge | Not added yet |
+| 3 | OpenTelemetry | Not added yet |
+| 4 | Alert to iTop incident | Not added yet |
+| 5 | Splunk Cloud | Not added yet |
+
+Every claim for a finished block is listed with its proof in the [evidence index](docs/evidence-index.md).
