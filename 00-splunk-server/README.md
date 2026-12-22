@@ -1,6 +1,6 @@
 # Block 0: One Splunk Enterprise server
 
-Home lab, December 2026. Region: ap-south-1 (Mumbai). Status: In progress. The server works; two evidence files are still to be added.
+Home lab, December 2026. Region: ap-south-1 (Mumbai). Status: In progress. The server works; one evidence file is still to be added.
 
 ## What I built
 
@@ -21,6 +21,7 @@ Splunk Web runs on port 8000, which is not opened in the security group. I reach
 
 | What it proves | File |
 | --- | --- |
+| Splunk runs as a systemd service: enabled at boot and active | [B0-01-systemd-status.png](screenshots/B0-01-systemd-status.png) |
 | A test event sent to the HTTP Event Collector was accepted and I found it by search | [B0-02-hec-event-search.png](screenshots/B0-02-hec-event-search.png) |
 | The HEC test returned Success, with the token read from Splunk's configuration instead of typed | [B0-03-hec-test-success.png](screenshots/B0-03-hec-test-success.png) |
 | The server runs on the Enterprise trial license, which expires on 20 February 2027 | [B0-04-license-trial.png](screenshots/B0-04-license-trial.png) |
