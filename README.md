@@ -4,7 +4,7 @@ My personal home lab for practising Splunk, AWS monitoring and incident workflow
 
 | Block | Topic | Status |
 | --- | --- | --- |
-| 0 | [One Splunk Enterprise server](00-splunk-server/README.md) | In progress: server works, one evidence file to add |
+| 0 | [One Splunk Enterprise server](00-splunk-server/README.md) | Done |
 | 1 | AWS networking and Flow Logs | Not added yet |
 | 2 | CloudWatch and EventBridge | Not added yet |
 | 3 | OpenTelemetry | Not added yet |
