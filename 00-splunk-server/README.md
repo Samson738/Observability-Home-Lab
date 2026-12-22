@@ -1,6 +1,6 @@
 # Block 0: One Splunk Enterprise server
 
-Home lab, December 2026. Region: ap-south-1 (Mumbai). Status: In progress. The server works; one evidence file is still to be added.
+Home lab, December 2026. Region: ap-south-1 (Mumbai). Status: Done.
 
 ## What I built
 
@@ -28,10 +28,13 @@ Splunk Web runs on port 8000, which is not opened in the security group. I reach
 | The `lab_app` index exists, is active and holds the test events | [B0-05-index-lab-app.png](screenshots/B0-05-index-lab-app.png) |
 | Receiving port 9997 is enabled for forwarders | [B0-06-receiving-9997.png](screenshots/B0-06-receiving-9997.png) |
 | The HEC token is enabled and writes to `lab_app`; the token value is covered | [B0-07-hec-token-list.png](screenshots/B0-07-hec-token-list.png) |
+| The security group allows SSH from my own IP only, with no rule for port 8000 | [B0-08-security-group.png](screenshots/B0-08-security-group.png) |
 
 ## What broke and how I found it
 
 **The first HEC test failed with `Invalid authorization` (code 3).** That reply means the request carried no valid token. I printed the length of my token variable and it was 0, so the Authorization header was empty. There were two causes. First, I had put the token inside the prompt text of the `read` command instead of typing it at the prompt, so the variable stayed empty. Second, after I switched to reading the token from Splunk's own configuration, my lookup used the wrong token name (`lab-hec` instead of `Lab_HEC`). I listed the HEC stanzas with `btool`, found the real name, and the same test returned `Success`.
+
+**The security group was open to the internet.** A review of my screenshots showed that the launch wizard's default group allowed SSH, HTTP and HTTPS from `0.0.0.0/0` ([before](screenshots/B0-08-security-group-before.png)). I removed the three open rules, which left one rule: SSH from my own IP address ([after](screenshots/B0-08-security-group.png)).
 
 ## What I would do differently
 
