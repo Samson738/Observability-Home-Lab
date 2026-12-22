@@ -1,0 +1,7 @@
+{
+  "Sid": "AllowEventBridge",
+  "Effect": "Allow",
+  "Principal": { "Service": "events.amazonaws.com" },
+  "Action": "sns:Publish",
+  "Resource": "arn:aws:sns:ap-south-1:<ACCOUNT_ID>:<TOPIC_NAME>"
+}
