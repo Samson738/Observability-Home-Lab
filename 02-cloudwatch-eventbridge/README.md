@@ -1,5 +1,7 @@
 # Block 2: CloudWatch agent, alarms and EventBridge
 
+[← Block 1](../01-aws-networking/README.md) · [All blocks](../README.md) · [Block 3 →](../03-opentelemetry-grafana/README.md)
+
 Home lab, 22 December 2026. Region: ap-south-1 (Mumbai). Status: Done. I deleted the alarms, rule, topic and instance the same day.
 
 ## What I built
