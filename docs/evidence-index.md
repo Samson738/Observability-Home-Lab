@@ -1,6 +1,6 @@
 # Evidence index
 
-Every claim on the front page, with the file that proves it.
+The claims from each block, with the file that proves each one. [All blocks](../README.md)
 
 | Claim | Proof | Block |
 | --- | --- | --- |
@@ -27,3 +27,23 @@ Every claim on the front page, with the file that proves it.
 | An alarm with the wrong dimensions stays INSUFFICIENT_DATA | [B2-06](../02-cloudwatch-eventbridge/screenshots/B2-06-wrong-dimensions.png) | 2 |
 | Stopping the instance emailed me the event | [B2-07](../02-cloudwatch-eventbridge/screenshots/B2-07-event-email.png) | 2 |
 | The lab's alarms, rule, topic and instance were deleted afterwards | [B2-08](../02-cloudwatch-eventbridge/screenshots/B2-08-cleanup-check.png) | 2 |
+| A slow request spends its time in the backend span | [B3-02](../03-opentelemetry-grafana/screenshots/B3-02-trace-waterfall-slow-span.png) | 3 |
+| p95 request duration comes from the Prometheus histogram | [B3-03](../03-opentelemetry-grafana/screenshots/B3-03-p95-latency.png) | 3 |
+| One trace ID finds the log lines of both services | [B3-04](../03-opentelemetry-grafana/screenshots/B3-04-loki-trace-id-search.png) | 3 |
+| The same trace ID opens in Tempo and shows the backend error | [B3-05](../03-opentelemetry-grafana/screenshots/B3-05-tempo-same-trace-id.png) | 3 |
+| Without instrumentation the backend logs an all-zero trace ID | [B3-06](../03-opentelemetry-grafana/screenshots/B3-06-drill-c-zero-trace-id.png) | 3 |
+| A Grafana alert opened an iTop incident through the relay | [B4-03](../04-grafana-alert-itop/screenshots/B4-03-incident-created.png) | 4 |
+| A repeat firing updated the open incident | [B4-04](../04-grafana-alert-itop/screenshots/B4-04-private-log-update.png) | 4 |
+| After the incident was resolved, the next firing opened a new one | [B4-05](../04-grafana-alert-itop/screenshots/B4-05-new-incident-after-resolve.png) | 4 |
+| The incident carries a handoff note and Origin Monitoring | [B4-08](../04-grafana-alert-itop/screenshots/B4-08-handoff-monitoring-origin.png) | 4 |
+| With the relay stopped, the test notification is refused | [B4-09](../04-grafana-alert-itop/screenshots/B4-09-drill-b-relay-down.png) | 4 |
+| A wrong iTop password shows as Invalid login in the relay log | [B4-11](../04-grafana-alert-itop/screenshots/B4-11-drill-a-invalid-login-and-fix.png) | 4 |
+| A wrong token is rejected with 403, then accepted once corrected | [B4-06](../04-grafana-alert-itop/screenshots/B4-06-drill-c-403-then-200.png) | 4 |
+| App logs reach Splunk Cloud over HEC | [B5-01](../05-splunk-cloud/screenshots/B5-01-curl-success.png) | 5 |
+| A search finds the backend `db timeout` events | [B5-02](../05-splunk-cloud/screenshots/B5-02-search-results.png) | 5 |
+| A Dashboard Studio chart shows them | [B5-03](../05-splunk-cloud/screenshots/B5-03-dashboard.png) | 5 |
+| A scheduled alert fired on them | [B5-04](../05-splunk-cloud/screenshots/B5-04-triggered-alerts.png) | 5 |
+| A wrong token and bad data return 403 and 400 | [B5-05](../05-splunk-cloud/screenshots/B5-05-hec-errors-token-and-data.png) | 5 |
+| Splunk's own log records a disabled token and a wrong index | [B5-12](../05-splunk-cloud/screenshots/B5-12-internal-hec-errors.png) | 5 |
+| The alert's search, schedule and time range | [B5-13](../05-splunk-cloud/screenshots/B5-13-alert-schedule.png) | 5 |
+| The alert's trigger, throttle and action | [B5-14](../05-splunk-cloud/screenshots/B5-14-alert-trigger.png) | 5 |
