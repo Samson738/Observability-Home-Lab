@@ -1,5 +1,7 @@
 # Block 1: VPC peering, troubleshooting and Flow Logs
 
+[← Block 0](../00-splunk-server/README.md) · [All blocks](../README.md) · [Block 2 →](../02-cloudwatch-eventbridge/README.md)
+
 Home lab, 22 December 2026. Region: ap-south-1 (Mumbai). Status: Done. I deleted the lab resources the same day.
 
 ## What I built
