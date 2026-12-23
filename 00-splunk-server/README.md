@@ -1,5 +1,7 @@
 # Block 0: One Splunk Enterprise server
 
+[All blocks](../README.md) · [Block 1 →](../01-aws-networking/README.md)
+
 Home lab, December 2026. Region: ap-south-1 (Mumbai). Status: Done.
 
 ## What I built
