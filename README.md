@@ -24,7 +24,7 @@ This is practice work in my own accounts, not production work. December 2026.
 Blocks 3 to 5 use the same small application.
 
 ```mermaid
-flowchart LR
+flowchart TD
   subgraph obs["obs-lab (EC2)"]
     app["frontend and backend<br/>Flask services"]
     lgtm["Grafana, Tempo,<br/>Loki, Prometheus"]
